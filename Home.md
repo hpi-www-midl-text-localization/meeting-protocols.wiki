@@ -4,5 +4,6 @@
 * [19.11.18 First Steps with Reinforcement Learning](19.11.18-First-Steps-with-Reinforcement-Learning)
 * [26.11.18 Next steps regarding presentation and reinforcement learning environment](26.11.18-Next-steps-regarding-presentation-and-reinforcement-learning-environment)
 * [10.12.18 First full learning pass; future steps regarding more intense training](10.12.18-First-full-learning-pass;-future-steps-regarding-more-intense-training)
+* [17.12.18 Plans over the Christmas period](17.12.18-Plans-over-the-Christmas-period)
 
 # [Contribution List](contribution-list)
