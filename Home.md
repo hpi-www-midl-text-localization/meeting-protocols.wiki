@@ -6,5 +6,6 @@
 * [10.12.18 First full learning pass; future steps regarding more intense training](10.12.18-First-full-learning-pass;-future-steps-regarding-more-intense-training)
 * [17.12.18 Plans over the Christmas period](17.12.18-Plans-over-the-Christmas-period)
 * [07.01.19 Progress report from the Christmas period](07.01.19-Progress-report-from-the-Christmas-period)
+* [14.01.19-%22Welcome-back,-Christian!%22-meeting](14.01.19 "Welcome back, Christian!" meeting)
 
 # [Contribution List](contribution-list)
