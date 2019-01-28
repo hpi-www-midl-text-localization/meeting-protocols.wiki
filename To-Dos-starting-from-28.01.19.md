@@ -1,0 +1,6 @@
+- [ ] Jona: Prepare the new training runs and environments
+- [ ] Jona: Remove the TensorBoard image logging
+- [ ] Jona: Make the train_agent.py script put the current timestamp into the agent filename
+- [ ] _Right now until Wednesday latest_: Run the training runs (either in parallel or sequential)
+- [ ] Adjust the evaluation script to use max 50 steps per image
+- [ ] Write a new evaluation script that generates two videos of an agent performing on one image
