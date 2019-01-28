@@ -5,3 +5,4 @@
 - [ ] Basti: Adjust the evaluation script to use max 50 steps per image
 - [ ] Basti: Write a new evaluation script that generates two videos of an agent performing on one image
 - [ ] Prepare the slides
+  - [ ] Federico and Jona: Recap on the previous agents and describe their characteristics, results and hyper parameters
