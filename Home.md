@@ -8,5 +8,6 @@
 * [07.01.19 Progress report from the Christmas period](07.01.19-Progress-report-from-the-Christmas-period)
 * [14.01.19 "Welcome back, Christian!" meeting](14.01.19-%22Welcome-back,-Christian!%22-meeting)
 * [21.01.19](21.01.19)
+* [28.01.19](28.01.19)
 
 # [Contribution List](contribution-list)
