@@ -8,6 +8,7 @@
 * Basti 
   * Doing initial implementation of the dataset-generator project
   * Formulating issues for the tasks to-be-done
+  * Implementing TensorBoard logging
   * Implementing evaluation script(s)
   * Implementing script(s) used for generating image sequences from already trained agents
 * Milan
