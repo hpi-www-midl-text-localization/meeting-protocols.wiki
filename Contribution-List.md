@@ -1,6 +1,10 @@
 * Jona
   * Doing some issues on the dataset-generator project 
-  * Setting up the text-localization-environment 
+  * Setting up the initial text-localization-environment
+  * Setting up the initial text-localization-agent
+  * Starting and monitoring the training runs
+  * Changing ChainerRL's Evaluator so that the IoU can be logged to TensorBoard as well
+  * Helping prepare and present the final presentation
 * Basti 
   * Doing initial implementation of the dataset-generator project
   * Formulating issues for the tasks to-be-done
