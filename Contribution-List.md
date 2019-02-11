@@ -8,6 +8,8 @@
 * Basti 
   * Doing initial implementation of the dataset-generator project
   * Formulating issues for the tasks to-be-done
+  * Implemented evaluation script(s)
+  * Implemented script(s) used for generating image sequences from already trained agents
 * Milan
   * Setting up tests and TravisCI infrastructure
   * Refactoring and hardening the AABB calculation and word rendering in the dataset-generator project
