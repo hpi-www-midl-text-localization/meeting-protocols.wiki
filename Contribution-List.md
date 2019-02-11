@@ -17,4 +17,6 @@
 * Kolya
   * 
 * Federico
-  * 
+  * Colored backgrounds and contrast checks in the dataset-generator project
+  * Helping prepare and presenting both presentations
+  * Implementing the ResNet-152 feature extractor and tweaking reward
