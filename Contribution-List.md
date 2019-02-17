@@ -15,7 +15,9 @@
   * Setting up tests and TravisCI infrastructure
   * Refactoring and hardening the AABB calculation and word rendering in the dataset-generator project
 * Kolya
-  * 
+  * Helping prepare and presenting both presentations
+  * (Maybe) fixing the memory leak in the training
+  * Supporting multiple fonts in the dataset generator
 * Federico
   * Colored backgrounds and contrast checks in the dataset-generator project
   * Helping prepare and presenting both presentations
