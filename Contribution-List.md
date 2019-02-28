@@ -13,7 +13,10 @@
   * Implementing script(s) used for generating image sequences from already trained agents
 * Milan
   * Setting up tests and TravisCI infrastructure
-  * Refactoring and hardening the AABB calculation and word rendering in the dataset-generator project
+  * Refactoring, implementing and hardening the AABB calculation and word rendering in the dataset-generator project
+  * Creating debug views in dataset-generator
+  * Help trying to fix memory leak in training
+  * Helping prepare and presenting final and mid presentations
 * Kolya
   * Helping prepare and presenting both presentations
   * (Maybe) fixing the memory leak in the training
